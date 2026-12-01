@@ -1,0 +1,94 @@
+{
+  "soc": {
+    "linear_baseline": {
+      "rmse_% SoC": 12.872,
+      "mae_% SoC": 9.693,
+      "r2": 0.8003,
+      "rmse_per_held_out_battery": {
+        "B0005": 11.313,
+        "B0006": 14.295,
+        "B0007": 14.04,
+        "B0018": 11.839
+      }
+    },
+    "linear_all_features": {
+      "rmse_% SoC": 7.575,
+      "mae_% SoC": 6.502,
+      "r2": 0.9271,
+      "rmse_per_held_out_battery": {
+        "B0005": 5.565,
+        "B0006": 6.185,
+        "B0007": 10.49,
+        "B0018": 8.059
+      }
+    },
+    "random_forest": {
+      "rmse_% SoC": 3.352,
+      "mae_% SoC": 2.373,
+      "r2": 0.9836,
+      "rmse_per_held_out_battery": {
+        "B0005": 1.703,
+        "B0006": 4.891,
+        "B0007": 1.812,
+        "B0018": 5.002
+      }
+    },
+    "gradient_boosting": {
+      "rmse_% SoC": 3.619,
+      "mae_% SoC": 2.714,
+      "r2": 0.981,
+      "rmse_per_held_out_battery": {
+        "B0005": 1.38,
+        "B0006": 5.319,
+        "B0007": 2.583,
+        "B0018": 5.193
+      }
+    }
+  },
+  "temperature": {
+    "linear_baseline": {
+      "rmse_°C": 1.429,
+      "mae_°C": 1.128,
+      "r2": 0.8461,
+      "rmse_per_held_out_battery": {
+        "B0005": 1.45,
+        "B0006": 1.878,
+        "B0007": 1.118,
+        "B0018": 1.27
+      }
+    },
+    "linear_all_features": {
+      "rmse_°C": 1.089,
+      "mae_°C": 0.962,
+      "r2": 0.8852,
+      "rmse_per_held_out_battery": {
+        "B0005": 0.67,
+        "B0006": 0.621,
+        "B0007": 2.111,
+        "B0018": 0.954
+      }
+    },
+    "random_forest": {
+      "rmse_°C": 0.661,
+      "mae_°C": 0.534,
+      "r2": 0.9635,
+      "rmse_per_held_out_battery": {
+        "B0005": 0.363,
+        "B0006": 0.601,
+        "B0007": 0.857,
+        "B0018": 0.824
+      }
+    },
+    "gradient_boosting": {
+      "rmse_°C": 0.668,
+      "mae_°C": 0.544,
+      "r2": 0.9638,
+      "rmse_per_held_out_battery": {
+        "B0005": 0.412,
+        "B0006": 0.63,
+        "B0007": 0.803,
+        "B0018": 0.826
+      }
+    }
+  }
+}
